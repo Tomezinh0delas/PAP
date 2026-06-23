@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8"/>
+  <title>Loona — Marketplace</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="loona.css"/>
+</head>
+<body data-theme="light">
+
+  <!-- ============ NAV ============ -->
+  <nav class="nav">
+    <div class="nav-left">
+      <div class="logo">
+        <div class="logo-mark">L</div>
+        <span class="logo-text">loona</span>
+      </div>
+      <div class="search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>
+        </svg>
+        <span class="search-placeholder">Pesquisar Stüssy, Nike, Carhartt…</span>
+        <span class="search-kbd">⌘ K</span>
+      </div>
+    </div>
+    <div class="nav-right">
+      <span class="nav-link active">Início</span>
+      <span class="nav-link">Catálogo</span>
+      <span class="nav-link">Vender</span>
+      <span class="nav-link with-badge">Mensagens <span class="badge-pill">3</span></span>
+      <div class="avatar">M</div>
+      <button class="theme-toggle" id="theme-toggle">
+        <span id="theme-icon">☀</span>
+        <span id="theme-label">Claro</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <!-- Cloud field -->
+    <div class="clouds" aria-hidden="true">
+      <div class="cloud cloud-1"></div>
+      <div class="cloud cloud-2"></div>
+      <div class="cloud cloud-3"></div>
+      <div class="cloud cloud-4"></div>
+      <div class="cloud cloud-5"></div>
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <div class="hero-eyebrow">
+          <span class="hero-dot"></span>
+          12 489 peças à tua espera
+        </div>
+        <h1 class="hero-title">
+          Descobre.<br/>
+          Compra.<br/>
+          <span class="hero-accent">Vende.</span>
+        </h1>
+        <p class="hero-text">
+          Um espaço mais limpo, mais rápido e mais bonito para encontrar o
+          que procuras — ou partilhar o que tens.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn-primary">Explorar catálogo <span>→</span></button>
+          <button class="btn-secondary">Publicar produto</button>
+        </div>
+        <div class="hero-stats">
+          <div><span class="hero-stat-num">12k+</span>peças ativas</div>
+          <div><span class="hero-stat-num">4.9★</span>avaliação média</div>
+          <div><span class="hero-stat-num">0%</span>comissão até 30/06</div>
+        </div>
+      </div>
+
+      <!-- 3D rotating carousel — populated by loona.js -->
+      <div class="carousel" id="carousel" aria-label="Produtos em destaque"></div>
+    </div>
+  </section>
+
+  <!-- ============ CATEGORIES ============ -->
+  <section class="section">
+    <div class="section-header">
+      <h2 class="section-title">Explora por vibe</h2>
+      <span class="section-link">Ver tudo →</span>
+    </div>
+    <div class="categories">
+      <div class="category-card cat-sneakers">
+        <div class="category-emoji">👟</div>
+        <div>
+          <div class="category-name">Sneakers</div>
+          <div class="category-count">3 104 peças</div>
+        </div>
+      </div>
+      <div class="category-card cat-streetwear">
+        <div class="category-emoji">🧢</div>
+        <div>
+          <div class="category-name">Streetwear</div>
+          <div class="category-count">2 847 peças</div>
+        </div>
+      </div>
+      <div class="category-card cat-vintage">
+        <div class="category-emoji">🌻</div>
+        <div>
+          <div class="category-name">Vintage</div>
+          <div class="category-count">892 peças</div>
+        </div>
+      </div>
+      <div class="category-card cat-denim">
+        <div class="category-emoji">👖</div>
+        <div>
+          <div class="category-name">Denim</div>
+          <div class="category-count">1 923 peças</div>
+        </div>
+      </div>
+      <div class="category-card cat-y2k">
+        <div class="category-emoji">✨</div>
+        <div>
+          <div class="category-name">Y2K</div>
+          <div class="category-count">567 peças</div>
+        </div>
+      </div>
+      <div class="category-card cat-outerwear">
+        <div class="category-emoji">🧥</div>
+        <div>
+          <div class="category-name">Outerwear</div>
+          <div class="category-count">1 247 peças</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRENDING ============ -->
+  <section class="section section-trending">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">☁ Trending agora</div>
+        <h2 class="section-title">O que está a voar</h2>
+      </div>
+      <div class="filters">
+        <span class="filter active">Todos</span>
+        <span class="filter">Mulher</span>
+        <span class="filter">Homem</span>
+        <span class="filter">Unissexo</span>
+      </div>
+    </div>
+    <div class="product-grid" id="product-grid"></div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div>© 2026 Loona — feito em Lisboa com ☁️</div>
+    <div class="footer-links">
+      <span>Termos</span>
+      <span>Privacidade</span>
+      <span>Ajuda</span>
+      <span>App</span>
+    </div>
+  </footer>
+
+  <script src="loona.js"></script>
+</body>
+</html>

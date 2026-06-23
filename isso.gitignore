@@ -1,0 +1,15 @@
+.env
+node_modules/
+vendor/
+.DS_Store
+Thumbs.db
+
+# ficheiros de configuração locais
+config-local.php
+conexao-local.php
+
+# backups
+*.zip
+*.rar
+*.7z
+*.sql
